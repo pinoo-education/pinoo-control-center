@@ -1,6 +1,6 @@
 // ======================================================
 //   Pinoo Moto Kart - 4x4 ARABA KONTROLÜ (Pinoo SDK)
-//   Pinoo Kontrol Merkezi "Live Firmware" protokolü ile çalışır.
+//   Pinoo Control Center "Live Firmware" protokolü ile çalışır.
 //
 //   Her komut '#' ile biter. Örn: A40#  RON#  CONN#
 //   (Seri Monitör'den denerken satır sonu olarak '#' yaz, ya da "Yeni satır" seç; ikisi de kabul edilir.)
@@ -71,7 +71,7 @@ void stopAllMotors() {
 }
 
 // A komutu hareketleri / "A" command movements
-// Sol ve sağ dönüş Pinoo Kontrol Merkezi'nin referans yazılımıyla aynıdır:
+// Sol ve sağ dönüş Pinoo Control Center'ın referans yazılımıyla aynıdır:
 //   sol: sol taraf yavaş geri, sağ taraf ileri / left: left side slow backward, right side forward
 //   sağ: sol taraf ileri, sağ taraf yavaş ileri / right: left side forward, right side slow forward
 void drive(int gear, int dir) {

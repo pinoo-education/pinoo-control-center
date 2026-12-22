@@ -103362,7 +103362,7 @@ $S:0}
 A.aFE.prototype={
 $1(a){var s="Pinoo Control Center",r=A.ah(a,B.o,t.J)
 r.toString
-return r.B("Pinoo Kontrol Merkezi",s,s)},
+return r.B(s,s,s)},
 $S:617}
 A.aFF.prototype={
 $2(a,b){var s,r,q,p,o,n
@@ -103404,9 +103404,9 @@ $S:621}
 A.oW.prototype={}
 A.ft.prototype={}
 A.uD.prototype={
-M(a){var s,r,q,p,o,n,m,l,k,j,i,h,g=null,f="Uygulama Hakk\u0131nda",e="About the App",d="\xc0 propos de l'application",c=A.ah(a,B.o,t.J)
-c.toString
-s=A.fX(g,!0,B.QQ,B.f,A.L(c.B(f,e,d),g,g,g,g,g,g))
+M(a){var s,r,q,p,o,n,m,l,k,j,i,h,g=null,f="Uygulama Hakk\u0131nda",e="About the App",d="\xc0 propos de l'application",c="Control Center",b=A.ah(a,B.o,t.J)
+b.toString
+s=A.fX(g,!0,B.QQ,B.f,A.L(b.B(f,e,d),g,g,g,g,g,g))
 r=t.c
 q=A.b([B.Rh,B.QG],r)
 p=A.jD(a,20,720,20)
@@ -103414,22 +103414,22 @@ o=A.W(B.d.aA(229.5),B.f.m()>>>16&255,B.f.m()>>>8&255,B.f.m()&255)
 n=A.c_(20)
 m=A.b([new A.bw(0,B.W,A.W(51,B.r.m()>>>16&255,B.r.m()>>>8&255,B.r.m()&255),B.iv,10)],t.V)
 l=t.p
-m=A.bq(g,A.b4(A.b([A.bq(g,A.vW("assets/pinoo_edu_logo.png",g,150,200),B.q,g,g,g,g,g,g,g,g,g,g,g),B.adI,A.L(c.B("Kontrol Merkezi","Control Center","Centre de contr\xf4le"),g,g,g,A.cI(g,g,B.js,g,g,g,g,g,g,g,g,16,g,g,B.a9,g,g,!0,g,g,g,g,g,g,g,g),g,g)],l),B.p,B.m,B.n),B.q,g,g,new A.bb(o,g,g,n,m,g,B.F),g,g,g,B.T2,B.dv,g,g,g)
-n=c.B(f,e,d)
-o=c.B("Pinoo Kontrol Merkezi, Pinoo robotik kitleri ile yap\u0131lan projeleri kolayca kontrol etmenizi sa\u011flayan mobil uygulamad\u0131r. Bluetooth ba\u011flant\u0131s\u0131 \xfczerinden kart\u0131n\u0131zla ileti\u015fim kurarak \xe7e\u015fitli kontrol i\u015flemlerini ger\xe7ekle\u015ftirebilirsiniz.","Pinoo Control Center is a mobile app that lets you easily control projects built with Pinoo robotics kits. You can connect to your board over Bluetooth and perform various control actions.","Pinoo Control Center est une application qui permet de contr\xf4ler facilement les projets r\xe9alis\xe9s avec les kits de robotique Pinoo. Tu peux te connecter \xe0 ta carte en Bluetooth et r\xe9aliser diff\xe9rentes actions de contr\xf4le.")
+m=A.bq(g,A.b4(A.b([A.bq(g,A.vW("assets/pinoo_edu_logo.png",g,150,200),B.q,g,g,g,g,g,g,g,g,g,g,g),B.adI,A.L(b.B(c,c,"Centre de contr\xf4le"),g,g,g,A.cI(g,g,B.js,g,g,g,g,g,g,g,g,16,g,g,B.a9,g,g,!0,g,g,g,g,g,g,g,g),g,g)],l),B.p,B.m,B.n),B.q,g,g,new A.bb(o,g,g,n,m,g,B.F),g,g,g,B.T2,B.dv,g,g,g)
+n=b.B(f,e,d)
+o=b.B("Pinoo Control Center, Pinoo robotik kitleri ile yap\u0131lan projeleri kolayca kontrol etmenizi sa\u011flayan mobil uygulamad\u0131r. Bluetooth ba\u011flant\u0131s\u0131 \xfczerinden kart\u0131n\u0131zla ileti\u015fim kurarak \xe7e\u015fitli kontrol i\u015flemlerini ger\xe7ekle\u015ftirebilirsiniz.","Pinoo Control Center is a mobile app that lets you easily control projects built with Pinoo robotics kits. You can connect to your board over Bluetooth and perform various control actions.","Pinoo Control Center est une application qui permet de contr\xf4ler facilement les projets r\xe9alis\xe9s avec les kits de robotique Pinoo. Tu peux te connecter \xe0 ta carte en Bluetooth et r\xe9aliser diff\xe9rentes actions de contr\xf4le.")
 k=A.c_(12)
 j=A.c_(12)
 i=B.d.aA(25.5)
 r=A.b([A.W(i,B.bb.m()>>>16&255,B.bb.m()>>>8&255,B.bb.m()&255),A.W(13,B.bb.m()>>>16&255,B.bb.m()>>>8&255,B.bb.m()&255)],r)
 h=A.c_(8)
 k=A.At(A.bq(g,A.b4(A.b([A.bA(A.b([A.bq(g,A.fH(B.tC,g,g,B.f,g,g,g,g,g,g,g,20,g,g),B.q,g,g,new A.bb(B.bb,g,g,h,g,g,B.F),g,g,g,g,B.ex,g,g,g),B.c4,A.L(n,g,g,g,B.hd,g,g)],l),B.p,B.m,B.n,0),B.as,A.L(o,g,g,g,B.lM,g,g)],l),B.a6,B.m,B.n),B.q,g,g,new A.bb(g,g,g,j,g,new A.dW(B.bh,B.cn,B.aW,r,g,g),B.F),g,g,g,g,B.bt,g,g,g),B.f,5,g,new A.cT(k,B.B))
-r=this.adp(c)
-j=this.adn(c)
-o=this.adG(c)
+r=this.adp(b)
+j=this.adn(b)
+o=this.adG(b)
 i=A.W(i,B.f.m()>>>16&255,B.f.m()>>>8&255,B.f.m()&255)
 n=A.c_(10)
 h=A.f2(A.W(B.d.aA(76.5),B.f.m()>>>16&255,B.f.m()>>>8&255,B.f.m()&255),1)
-return A.f7(s,g,A.bq(g,A.kf(A.b4(A.b([m,k,B.pv,r,B.pv,j,B.pv,o,B.db,A.bq(g,A.L(c.B("\u2764\ufe0f Pinoo robotik e\u011fitim setleri ile \xf6\u011frenmeye devam edin!\n\n\ud83d\ude80 Teknoloji ile gelece\u011fi in\u015fa ediyoruz.","\u2764\ufe0f Keep learning with Pinoo robotics education kits!\n\n\ud83d\ude80 We are building the future with technology.","\u2764\ufe0f Continue d'apprendre avec les kits \xe9ducatifs de robotique Pinoo !\n\n\ud83d\ude80 Nous construisons l'avenir avec la technologie."),g,g,g,B.ahv,B.aJ,g),B.q,g,g,new A.bb(i,g,h,n,g,g,B.F),g,g,g,g,B.Tc,g,g,g)],l),B.p,B.m,B.n),p),B.q,g,g,new A.bb(g,g,g,g,g,new A.dW(B.fb,B.ek,B.aW,q,g,g),B.F),g,g,g,g,g,g,g,g),g)},
+return A.f7(s,g,A.bq(g,A.kf(A.b4(A.b([m,k,B.pv,r,B.pv,j,B.pv,o,B.db,A.bq(g,A.L(b.B("\u2764\ufe0f Pinoo robotik e\u011fitim setleri ile \xf6\u011frenmeye devam edin!\n\n\ud83d\ude80 Teknoloji ile gelece\u011fi in\u015fa ediyoruz.","\u2764\ufe0f Keep learning with Pinoo robotics education kits!\n\n\ud83d\ude80 We are building the future with technology.","\u2764\ufe0f Continue d'apprendre avec les kits \xe9ducatifs de robotique Pinoo !\n\n\ud83d\ude80 Nous construisons l'avenir avec la technologie."),g,g,g,B.ahv,B.aJ,g),B.q,g,g,new A.bb(i,g,h,n,g,g,B.F),g,g,g,g,B.Tc,g,g,g)],l),B.p,B.m,B.n),p),B.q,g,g,new A.bb(g,g,g,g,g,new A.dW(B.fb,B.ek,B.aW,q,g,g),B.F),g,g,g,g,g,g,g,g),g)},
 adG(a){var s=this,r=null,q=A.c_(12),p=A.c_(12),o=A.b([A.W(B.d.aA(25.5),B.e3.m()>>>16&255,B.e3.m()>>>8&255,B.e3.m()&255),A.W(13,B.e3.m()>>>16&255,B.e3.m()>>>8&255,B.e3.m()&255)],t.c),n=t.p
 return A.At(A.bq(r,A.b4(A.b([A.bA(A.b([A.bq(r,B.Va,B.q,r,r,new A.bb(B.e3,r,r,A.c_(8),r,r,B.F),r,r,r,r,B.ex,r,r,r),B.c4,A.L(a.B("Sosyal Medya","Social Media","R\xe9seaux sociaux"),r,r,r,B.hd,r,r)],n),B.p,B.m,B.n,0),B.as,A.L(a.B("Bizi takip edin:","Follow us:","Suis-nous :"),r,r,r,B.iV,r,r),B.aw,A.bA(A.b([s.At(B.rD,B.TB,new A.a9C(),"Facebook"),B.pt,s.At(B.rB,B.TC,new A.a9D(),"Instagram"),B.pt,s.At(B.rr,B.TD,new A.a9E(),"YouTube"),B.pt,s.At(B.js,B.TA,new A.a9F(),"LinkedIn")],n),B.p,B.eM,B.n,0)],n),B.a6,B.m,B.n),B.q,r,r,new A.bb(r,r,r,p,r,new A.dW(B.bh,B.cn,B.aW,o,r,r),B.F),r,r,r,r,B.bt,r,r,r),B.f,5,r,new A.cT(q,B.B))},
 At(a,b,c,d){var s=null
@@ -105679,17 +105679,17 @@ $S:21}
 A.R4.prototype={
 aoI(a,b){var s=A.mz(new A.aim(b),null,t.z)
 A.bX(a,!1).ht(s)},
-M(a){var s,r,q,p,o,n,m,l,k,j=null,i="Pinoo Control Center",h=A.ah(a,B.o,t.J)
-h.toString
+M(a){var s,r,q,p,o,n,m,l,k,j=null,i="Pinoo Control Center",h="Control Center",g=A.ah(a,B.o,t.J)
+g.toString
 s=A.bl(a,B.dg,t.l).w.a.a>=900
-r=A.L(h.B("Pinoo Kontrol Merkezi",i,i),j,j,j,B.KU,j,j)
+r=A.L(g.B(i,i,i),j,j,j,B.KU,j,j)
 q=t.p
-r=A.fX(A.b([A.l6(j,j,B.V3,j,j,new A.aip(a),j,j,h.B("Uygulama Hakk\u0131nda","About the App","\xc0 propos de l'application"))],q),!0,B.aG,B.f,r)
+r=A.fX(A.b([A.l6(j,j,B.V3,j,j,new A.aip(a),j,j,g.B("Uygulama Hakk\u0131nda","About the App","\xc0 propos de l'application"))],q),!0,B.aG,B.f,r)
 p=A.jD(a,96,1100,s?28:20)
 o=B.f.hA(0.92)
 n=A.c_(20)
 m=A.b([new A.bw(0,B.W,B.r.hA(0.2),B.iv,10)],t.V)
-m=A.b([A.eN(A.bq(j,A.b4(A.b([A.vW("assets/pinoo_edu_logo.png",j,90,160),B.eZ,A.L(h.B("Kontrol Merkezi","Control Center","Centre de contr\xf4le"),j,j,j,A.cI(j,j,B.js,j,j,j,j,j,j,j,j,15,j,j,B.a9,j,j,!0,j,j,j,j,j,j,j,j),j,j)],q),B.p,B.m,B.aN),B.q,j,j,new A.bb(o,j,j,n,m,j,B.F),j,j,j,j,B.Tl,j,j,j),j,j),B.Kh,A.L(h.B("Hangi kart\u0131 kullan\u0131yorsun?","Which board are you using?","Quelle carte utilises-tu ?"),j,j,j,B.KP,j,j),B.dI,A.L(h.B("Kart\u0131n\u0131 se\xe7; ona uygun projeleri, ba\u011flanmadan \xf6nce gerekenleri ve ba\u011flant\u0131 ad\u0131mlar\u0131n\u0131 birlikte g\xf6relim.","Pick your board and we will go through its projects, what you need before connecting, and the connection steps.","Choisis ta carte : nous verrons ses projets, ce qu'il faut avant de se connecter, puis la connexion."),j,j,j,A.cI(j,j,B.f.hA(0.9),j,j,j,j,j,j,j,j,14,j,j,j,j,1.4,!0,j,j,j,j,j,j,j,j),j,j),B.db],q)
+m=A.b([A.eN(A.bq(j,A.b4(A.b([A.vW("assets/pinoo_edu_logo.png",j,90,160),B.eZ,A.L(g.B(h,h,"Centre de contr\xf4le"),j,j,j,A.cI(j,j,B.js,j,j,j,j,j,j,j,j,15,j,j,B.a9,j,j,!0,j,j,j,j,j,j,j,j),j,j)],q),B.p,B.m,B.aN),B.q,j,j,new A.bb(o,j,j,n,m,j,B.F),j,j,j,j,B.Tl,j,j,j),j,j),B.Kh,A.L(g.B("Hangi kart\u0131 kullan\u0131yorsun?","Which board are you using?","Quelle carte utilises-tu ?"),j,j,j,B.KP,j,j),B.dI,A.L(g.B("Kart\u0131n\u0131 se\xe7; ona uygun projeleri, ba\u011flanmadan \xf6nce gerekenleri ve ba\u011flant\u0131 ad\u0131mlar\u0131n\u0131 birlikte g\xf6relim.","Pick your board and we will go through its projects, what you need before connecting, and the connection steps.","Choisis ta carte : nous verrons ses projets, ce qu'il faut avant de se connecter, puis la connexion."),j,j,j,A.cI(j,j,B.f.hA(0.9),j,j,j,j,j,j,j,j,14,j,j,j,j,1.4,!0,j,j,j,j,j,j,j,j),j,j),B.db],q)
 if(s){o=A.b([],q)
 for(l=0;l<3;++l){n=A.b([],q)
 if(l>0)n.push(B.adF)
@@ -105698,8 +105698,8 @@ B.b.P(o,n)}m.push(new A.RB(A.bA(o,B.dr,B.m,B.n,0),j))}else for(k=0;k<3;++k)B.b.P
 m.push(B.as)
 q=a.am(t.Gk).r.f
 q.toString
-m.push(this.adu(h,q))
-return A.f7(r,B.ru,new A.wA(A.eo(!0,A.kf(A.b4(m,B.dr,B.m,B.n),p),B.a3,!0),j),new A.vK(B.Vd,B.f,B.bv,new A.aiq(a),A.L(h.B("Kullan\u0131m Sihirbaz\u0131","Getting Started","Prise en main"),j,j,j,j,j,j),j))},
+m.push(this.adu(g,q))
+return A.f7(r,B.ru,new A.wA(A.eo(!0,A.kf(A.b4(m,B.dr,B.m,B.n),p),B.a3,!0),j),new A.vK(B.Vd,B.f,B.bv,new A.aiq(a),A.L(g.B("Kullan\u0131m Sihirbaz\u0131","Getting Started","Prise en main"),j,j,j,j,j,j),j))},
 S4(a,b,c){var s,r,q,p,o,n,m,l,k,j=null,i="Activation",h=A.ah(a,B.o,t.J)
 h.toString
 s=""+A.aZY(b).length
@@ -106780,7 +106780,7 @@ ap(){return new A.a7e(A.b72())}}
 A.a7e.prototype={
 M(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=A.ah(a,B.o,t.J)
 f.toString
-s=A.b([new A.n9(f.B("Ho\u015f Geldiniz!","Welcome!","Bienvenue !"),f.B("Pinoo Kontrol Merkezi'ne ho\u015f geldiniz!\n\nBu uygulama ile Pinoo kartlar\u0131n\u0131z\u0131 ba\u011flayarak mod\xfclleri kontrol edebilir ve PinooBot'unuzu s\xfcrebilirsiniz.","Welcome to Pinoo Control Center!\n\nWith this app, you can connect your Pinoo boards to control modules and drive your PinooBot.","Bienvenue dans Pinoo Control Center !\n\nAvec cette application, tu peux connecter tes cartes Pinoo pour contr\xf4ler des modules et piloter ton PinooBot."),B.UE,B.PU),new A.n9(f.B("Uyumlu Kartlar","Supported Boards","Cartes prises en charge"),f.B("Uygulamam\u0131z; Pinoo One, Pinoo Shield, Pinoo Bricky ve Pinoo Moto kartlar\u0131 ile tam uyumlu \xe7al\u0131\u015fmaktad\u0131r.","Our app is fully compatible with Pinoo One, Pinoo Shield, Pinoo Bricky, and Pinoo Moto boards.","L'application est compatible avec les cartes Pinoo One, Pinoo Shield, Pinoo Bricky et Pinoo Moto."),B.U0,B.bb),new A.n9(f.B("Bluetooth Ba\u011flant\u0131s\u0131","Bluetooth Connection","Connexion Bluetooth"),f.B('\xd6ncelikle cihaz\u0131n\u0131z\u0131n Bluetooth \xf6zelli\u011fini a\xe7\u0131n.\n\nDaha sonra "Pinoo Kart Ara" butonuna basarak robotunuzu bulun ve ba\u011flan\u0131n.','First, turn on Bluetooth on your device.\n\nThen tap "Scan for Pinoo Board" to find and connect to your robot.',"Active d'abord le Bluetooth de ton appareil.\n\nTouche ensuite \xab Rechercher la carte Pinoo \xbb pour trouver ton robot et t'y connecter."),B.jY,B.bc),new A.n9(f.B("Pinoo Mod\xfclleri","Pinoo Modules","Modules Pinoo"),f.B("LED, Buzzer, RGB Neopixel, Mesafe, Servo, LDR ve DHT gibi mod\xfclleri ba\u011flay\u0131p anl\u0131k olarak kontrol edebilirsiniz.","Connect and control modules like LED, Buzzer, RGB Neopixel, Distance, Servo, LDR, and DHT instantly.","Connecte et contr\xf4le instantan\xe9ment des modules comme LED, buzzer, Neopixel RVB, distance, servo, LDR et DHT."),B.Us,B.oD),new A.n9(f.B("PinooBot Kontrol\xfc","PinooBot Control","Contr\xf4le PinooBot"),f.B("Ba\u011flant\u0131 kurulduktan sonra PinooBot kontrol ekran\u0131na ge\xe7eceksiniz.\n\n\u0130leri, geri, sol ve sa\u011f y\xf6n tu\u015flar\u0131 ile robotunuzu kontrol edin.","After connecting, you will switch to the PinooBot control screen.\n\nUse forward, backward, left and right controls to drive your robot.","Une fois connect\xe9, tu passes \xe0 l'\xe9cran de contr\xf4le PinooBot.\n\nUtilise les commandes avant, arri\xe8re, gauche et droite pour piloter ton robot."),B.U4,B.bv),new A.n9(f.B("G\xfcvenli Kullan\u0131m","Safe Use","Utilisation s\xfbre"),f.B("Robotunuzu g\xfcvenli bir alanda kullan\u0131n.\n\nMerdiven kenarlar\u0131 ve y\xfcksek yerlerden uzak tutun.\n\nKeyifli kullan\u0131mlar!","Use your robot in a safe area.\n\nKeep it away from stairs and high places.\n\nHave fun!","Utilise ton robot dans un endroit s\xfbr.\n\n\xc9loigne-le des escaliers et des endroits en hauteur.\n\nAmuse-toi bien !"),B.Ul,B.F5)],t.Zj)
+s=A.b([new A.n9(f.B("Ho\u015f Geldiniz!","Welcome!","Bienvenue !"),f.B("Pinoo Control Center'a ho\u015f geldiniz!\n\nBu uygulama ile Pinoo kartlar\u0131n\u0131z\u0131 ba\u011flayarak mod\xfclleri kontrol edebilir ve PinooBot'unuzu s\xfcrebilirsiniz.","Welcome to Pinoo Control Center!\n\nWith this app, you can connect your Pinoo boards to control modules and drive your PinooBot.","Bienvenue dans Pinoo Control Center !\n\nAvec cette application, tu peux connecter tes cartes Pinoo pour contr\xf4ler des modules et piloter ton PinooBot."),B.UE,B.PU),new A.n9(f.B("Uyumlu Kartlar","Supported Boards","Cartes prises en charge"),f.B("Uygulamam\u0131z; Pinoo One, Pinoo Shield, Pinoo Bricky ve Pinoo Moto kartlar\u0131 ile tam uyumlu \xe7al\u0131\u015fmaktad\u0131r.","Our app is fully compatible with Pinoo One, Pinoo Shield, Pinoo Bricky, and Pinoo Moto boards.","L'application est compatible avec les cartes Pinoo One, Pinoo Shield, Pinoo Bricky et Pinoo Moto."),B.U0,B.bb),new A.n9(f.B("Bluetooth Ba\u011flant\u0131s\u0131","Bluetooth Connection","Connexion Bluetooth"),f.B('\xd6ncelikle cihaz\u0131n\u0131z\u0131n Bluetooth \xf6zelli\u011fini a\xe7\u0131n.\n\nDaha sonra "Pinoo Kart Ara" butonuna basarak robotunuzu bulun ve ba\u011flan\u0131n.','First, turn on Bluetooth on your device.\n\nThen tap "Scan for Pinoo Board" to find and connect to your robot.',"Active d'abord le Bluetooth de ton appareil.\n\nTouche ensuite \xab Rechercher la carte Pinoo \xbb pour trouver ton robot et t'y connecter."),B.jY,B.bc),new A.n9(f.B("Pinoo Mod\xfclleri","Pinoo Modules","Modules Pinoo"),f.B("LED, Buzzer, RGB Neopixel, Mesafe, Servo, LDR ve DHT gibi mod\xfclleri ba\u011flay\u0131p anl\u0131k olarak kontrol edebilirsiniz.","Connect and control modules like LED, Buzzer, RGB Neopixel, Distance, Servo, LDR, and DHT instantly.","Connecte et contr\xf4le instantan\xe9ment des modules comme LED, buzzer, Neopixel RVB, distance, servo, LDR et DHT."),B.Us,B.oD),new A.n9(f.B("PinooBot Kontrol\xfc","PinooBot Control","Contr\xf4le PinooBot"),f.B("Ba\u011flant\u0131 kurulduktan sonra PinooBot kontrol ekran\u0131na ge\xe7eceksiniz.\n\n\u0130leri, geri, sol ve sa\u011f y\xf6n tu\u015flar\u0131 ile robotunuzu kontrol edin.","After connecting, you will switch to the PinooBot control screen.\n\nUse forward, backward, left and right controls to drive your robot.","Une fois connect\xe9, tu passes \xe0 l'\xe9cran de contr\xf4le PinooBot.\n\nUtilise les commandes avant, arri\xe8re, gauche et droite pour piloter ton robot."),B.U4,B.bv),new A.n9(f.B("G\xfcvenli Kullan\u0131m","Safe Use","Utilisation s\xfbre"),f.B("Robotunuzu g\xfcvenli bir alanda kullan\u0131n.\n\nMerdiven kenarlar\u0131 ve y\xfcksek yerlerden uzak tutun.\n\nKeyifli kullan\u0131mlar!","Use your robot in a safe area.\n\nKeep it away from stairs and high places.\n\nHave fun!","Utilise ton robot dans un endroit s\xfbr.\n\n\xc9loigne-le des escaliers et des endroits en hauteur.\n\nAmuse-toi bien !"),B.Ul,B.F5)],t.Zj)
 r=A.L(f.B("Kullan\u0131m Sihirbaz\u0131","Getting Started","Prise en main"),g,g,g,g,g,g)
 q=t.p
 r=A.fX(A.b([A.h9(A.L(f.B("Atla","Skip","Passer"),g,g,g,B.KT,g,g),g,g,new A.aL_(a),g,g)],q),!0,B.PQ,B.f,r)
