@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "boards": {
+    "pinooOne": {
+      "ledControl": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "buzzerControl": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgbNeopixel": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "servo": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ldr": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "dht": [
+        1,
+        2,
+        3
+      ],
+      "hcsr04": [
+        5,
+        6
+      ]
+    },
+    "pinooMoto": {
+      "ledControl": [
+        1,
+        2
+      ],
+      "buzzerControl": [
+        1,
+        2
+      ],
+      "rgbNeopixel": [
+        1,
+        2
+      ],
+      "servo": [
+        1,
+        2
+      ],
+      "ldr": [
+        3
+      ],
+      "dht": [
+        1,
+        2
+      ],
+      "hcsr04": [
+        1,
+        2
+      ]
+    },
+    "pinooEsp32": {
+      "ledControl": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "buzzerControl": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "rgbNeopixel": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "servo": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "ldr": [
+        5,
+        8,
+        9
+      ],
+      "dht": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "hcsr04": [
+        3,
+        4
+      ]
+    }
+  },
+  "links": {
+    "docsBase": "https://pinoo-education.github.io/pinoo-docs/{lang}/",
+    "studio": "https://pinoocode.com",
+    "motoCarExample": "https://pinoo-education.github.io/pinoo-docs/{lang}/moto/projects/bluetooth-4x4-car/",
+    "facebook": "https://www.facebook.com/pinooroboticss",
+    "instagram": "https://www.instagram.com/pinoorobotics/",
+    "youtube": "https://www.youtube.com/c/pinoorobotics",
+    "linkedin": "https://www.linkedin.com/company/pinoo-education/",
+    "mobilitysoftware": "https://mobilitysoftware.net",
+    "pinooSite": "https://pinoo.io"
+  },
+  "texts": {}
+}
